@@ -109,7 +109,7 @@
         <!-- Integration tests (*IT.java) load the packaged jar into a real Keycloak container. -->
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-failsafe-plugin</artifactId>
-        <version>3.6.1</version>
+        <version>3.7.0</version>
         <configuration>
           <!-- Keep the integration-test JVM consistent with the unit-test JVM. -->
           <argLine>-Djava.util.logging.manager=org.jboss.logmanager.LogManager</argLine>
