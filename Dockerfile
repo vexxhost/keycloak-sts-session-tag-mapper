@@ -5,7 +5,7 @@
 # that copies the jar into Keycloak's providers directory, or with
 # `COPY --from=` when building a custom Keycloak image.
 
-FROM --platform=$BUILDPLATFORM maven:3.10.0-eclipse-temurin-21@sha256:9673eef9ed503146591667ffb92eaaa22f1b8899ed60d9df0df4da3f3a1214a6 AS build
+FROM --platform=$BUILDPLATFORM maven:3.10.3-eclipse-temurin-21@sha256:f730a52ec8fe6a7d1de467e7e06f5dc002691ef6c631ef6b7fb166f56b6e1ba2 AS build
 WORKDIR /src
 COPY pom.xml LICENSE ./
 COPY src ./src
