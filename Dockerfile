@@ -18,7 +18,7 @@ RUN --mount=type=cache,target=/root/.m2 \
 FROM scratch AS jar
 COPY --from=build /dist/keycloak-sts-session-tag-mapper.jar /
 
-FROM busybox:1.38.0@sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4
+FROM busybox:1.38.0@sha256:850f8d5ddea5167d5818f023fbbf809d9dcffc9d3c844e597e26b27b401ab7d5
 COPY LICENSE /licenses/LICENSE
 COPY --from=build /dist/keycloak-sts-session-tag-mapper.jar /opt/keycloak/providers/keycloak-sts-session-tag-mapper.jar
 RUN mkdir /providers && chown 65534:65534 /providers
